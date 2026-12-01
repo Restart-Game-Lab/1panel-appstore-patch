@@ -21,15 +21,15 @@ jobs:
             pgvector_version: "0.7.4"
           - pg_version: "13.23"
             pgvector_version: "0.8.2"
-          - pg_version: "14.23"
+          - pg_version: "14.25"
             pgvector_version: "0.8.2"
-          - pg_version: "15.18"
+          - pg_version: "15.20"
             pgvector_version: "0.8.2"
-          - pg_version: "16.14"
+          - pg_version: "16.16"
             pgvector_version: "0.8.2"
-          - pg_version: "17.10"
+          - pg_version: "17.12"
             pgvector_version: "0.8.2"
-          - pg_version: "18.4"
+          - pg_version: "18.7"
             pgvector_version: "0.8.2"
 
     steps:
@@ -52,7 +52,7 @@ jobs:
           images: ghcr.io/${{ github.repository }}/postgresql-patch
           tags: |
             type=raw,value=${{ matrix.pg_version }}-alpine
-            type=raw,value=latest,enable=${{ matrix.pg_version == '18.4' }}
+            type=raw,value=latest,enable=${{ matrix.pg_version == '18.7' }}
           labels: |
             org.opencontainers.image.title=PostgreSQL Patch
             org.opencontainers.image.description=PostgreSQL ${{ matrix.pg_version }} + pgvector + pg_repack + pg_hint_plan + pg_cron + PostGIS

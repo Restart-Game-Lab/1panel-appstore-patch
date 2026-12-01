@@ -41,18 +41,20 @@
 
 ## 版本列表
 
-| PostgreSQL 版本 | 基础镜像 | pgvector 版本 | PostGIS 版本 | 镜像 Tag |
+| PostgreSQL 版本 | pgvector 版本 | PostGIS 版本 | 镜像 Tag | 数据卷挂载路径 |
 |---|---|---|---|---|
-| 12.22 | alpine:3.16 | 0.7.4 | 3.5.3 | `12.22-alpine-patch` |
-| 13.23 | alpine:3.16 | 0.8.2 | 3.5.3 | `13.23-alpine-patch` |
-| 14.23 | alpine:3.16 | 0.8.2 | 3.5.3 | `14.23-alpine-patch` |
-| 15.18 | alpine:3.16 | 0.8.2 | 3.5.3 | `15.18-alpine-patch` |
-| 16.14 | alpine:3.20 | 0.8.2 | 3.5.3 | `16.14-alpine-patch` |
-| 17.10 | alpine:3.20 | 0.8.2 | 3.5.3 | `17.10-alpine-patch` |
-| 18.4 | alpine:3.20 | 0.8.2 | 3.5.3 | `18.4-alpine-patch` |
+| 12.22 | 0.7.4 | 3.5.3 | `12.22-alpine` | `./data:/var/lib/postgresql/data` |
+| 13.23 | 0.8.2 | 3.5.3 | `13.23-alpine` | `./data:/var/lib/postgresql/data` |
+| 14.25 | 0.8.2 | 3.5.3 | `14.25-alpine` | `./data:/var/lib/postgresql/data` |
+| 15.20 | 0.8.2 | 3.5.3 | `15.20-alpine` | `./data:/var/lib/postgresql/data` |
+| 16.16 | 0.8.2 | 3.5.3 | `16.16-alpine` | `./data:/var/lib/postgresql/data` |
+| 17.12 | 0.8.2 | 3.5.3 | `17.12-alpine` | `./data:/var/lib/postgresql/data` |
+| 18.7 | 0.8.2 | 3.5.3 | `18.7-alpine` / `latest` | `./data:/var/lib/postgresql` |
+
+> 注：自 PostgreSQL 18 起，官方镜像将默认 `PGDATA` 调整为 `/var/lib/postgresql/18/docker`，因此 `18.7-alpine` 与官方 1Panel 商店一致，采用 `./data:/var/lib/postgresql` 挂载路径。
 
 ## 镜像地址
 
 ```bash
-docker pull ghcr.io/restart-game-lab/postgresql-patch:18.4-alpine-patch
+docker pull ghcr.io/restart-game-lab/1panel-appstore-patch/postgresql-patch:18.7-alpine
 ```

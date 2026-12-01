@@ -11,15 +11,24 @@ additionalProperties:
     shortDescZh: 预装 pgvector/PostGIS/pg_cron 等扩展的 PostgreSQL
     shortDescEn: PostgreSQL with pgvector, PostGIS, pg_cron and other extensions pre-installed
     description:
-        en: PostgreSQL with pgvector, PostGIS, pg_cron, pg_repack and other extensions pre-installed.
-        zh: 预装 pgvector、PostGIS、pg_cron、pg_repack 等扩展的 PostgreSQL。
+        en: PostgreSQL with pgvector, PostGIS, pg_cron, pg_repack and other extensions pre-installed
+        es-es: PostgreSQL con pgvector, PostGIS, pg_cron, pg_repack y otras extensiones preinstaladas
+        fa: 'پایگاه داده PostgreSQL همراه با افزونه‌های از پیش نصب‌شده pgvector، PostGIS، pg_cron و pg_repack'
+        ja: pgvector、PostGIS、pg_cron、pg_repack などの拡張機能を事前インストールした PostgreSQL
+        ms: PostgreSQL dengan sambungan pgvector, PostGIS, pg_cron, pg_repack dan lain-lain yang diprapasang
+        pt-br: PostgreSQL com pgvector, PostGIS, pg_cron, pg_repack e outras extensões pré-instaladas
+        ru: PostgreSQL с предустановленными расширениями pgvector, PostGIS, pg_cron, pg_repack и другими
+        ko: pgvector, PostGIS, pg_cron, pg_repack 등 확장이 사전 설치된 PostgreSQL
+        zh-hant: 預裝 pgvector、PostGIS、pg_cron、pg_repack 等擴展的 PostgreSQL
+        zh: 预装 pgvector、PostGIS、pg_cron、pg_repack 等扩展的 PostgreSQL
+        tr: pgvector, PostGIS, pg_cron, pg_repack ve diğer uzantıları önceden yüklenmiş PostgreSQL
     type: runtime
     crossVersionUpdate: false
     limit: 0
     recommend: 201
     batchInstallSupport: true
     website: https://www.postgresql.org/
-    github: https://github.com/Restart-Game-Lab/postgresql-patch
+    github: https://github.com/Restart-Game-Lab/1panel-appstore-patch
     document: https://www.postgresql.org/docs/
     memoryRequired: 1024
     architectures:

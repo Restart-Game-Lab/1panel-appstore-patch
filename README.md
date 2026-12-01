@@ -42,7 +42,7 @@ bash install.sh
 docker pull ghcr.io/restart-game-lab/openresty-tongsuo:latest
 
 # PostgreSQL Patch (选择版本)
-docker pull ghcr.io/restart-game-lab/postgresql-patch:18.4-alpine-patch
+docker pull ghcr.io/restart-game-lab/1panel-appstore-patch/postgresql-patch:18.7-alpine
 ```
 
 ## 许可证
